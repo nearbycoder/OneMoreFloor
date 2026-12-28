@@ -1,0 +1,30 @@
+{
+  "id": "/OneMoreFloor/",
+  "name": "One More Floor",
+  "short_name": "One More Floor",
+  "description": "Run the elevator in a hotel that rearranges itself between stops. A score-attack elevator game.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#120914",
+  "theme_color": "#120914",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
